@@ -1,4 +1,4 @@
-# Hospital Appointment API
+# Hospital Appointment API.
 
 A backend API project built using Node.js, TypeScript, PostgreSQL and Prisma ORM.
 
